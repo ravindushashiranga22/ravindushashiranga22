@@ -1,7 +1,3 @@
-Ow machan. Oya dunnu template eka **original owner's data/claims godak thiyena** template ekak. Oyage profile ekata ඒවා 그대로 තියාගත්තොත් wrong impression ekak enawa. ඒ නිසා mama eka **Ravindu-focused + Cyber Security-focused + QA 3 years + UCSC BIT 3rd year + security testing experience** widiyata clean karala haduwa.
-
-**Important:** `GitHub username`, LinkedIn, email, HTB profile wage dewal mama danne nathi nisa placeholders dala thiyenawa. Ewa replace karanna.
-
 <h1 align="center">Hi 👋, I'm Ravindu Shashiranga</h1>
 
 <p align="center">
